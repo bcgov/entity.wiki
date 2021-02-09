@@ -1,1 +1,29 @@
-Welcome to the entity wiki!
+<h1>Acronyms</h1>
+<dl>
+  <dt>AR</dt>
+  <dd>Annual Report (filing)</dd>
+
+  <dt>BCOL</dt>
+  <dd>BC OnLine (https://www.bconline.gov.bc.ca/)</dd>
+
+  <dt>BCROS</dt>
+  <dd>BC Registries and Online Services</dd>
+
+  <dt>COA</dt>
+  <dd>Change Of Addresses (filing)</dd>
+
+  <dt>COD</dt>
+  <dd>Change of Directors (filing)</dd>
+
+  <dt>COLIN</dt>
+  <dd>Corporate Online (https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html)</dd>
+
+  <dt>IA</dt>
+  <dd>Incorporation Application(filing)</dd>
+
+  <dt>NOA</dt>
+  <dd>Notice Of Articles (document)</dd>
+
+  <dt>SBC</dt>
+  <dd>Service BC</dd>
+</dl>
