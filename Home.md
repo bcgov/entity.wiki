@@ -4,7 +4,7 @@
   <dd>Annual Report (filing)</dd>
 
   <dt>BCOL</dt>
-  <dd>BC OnLine (https://www.bconline.gov.bc.ca/)</dd>
+  <dd><a href="https://www.bconline.gov.bc.ca/">BC OnLine</a></dd>
 
   <dt>BCROS</dt>
   <dd>BC Registries and Online Services</dd>
@@ -16,7 +16,7 @@
   <dd>Change of Directors (filing)</dd>
 
   <dt>COLIN</dt>
-  <dd>Corporate Online (https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html)</dd>
+  <dd><a href="https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html">Corporate Online</a></dd>
 
   <dt>IA</dt>
   <dd>Incorporation Application(filing)</dd>
