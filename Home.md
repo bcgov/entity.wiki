@@ -21,6 +21,9 @@
   <dt>IA</dt>
   <dd>Incorporation Application(filing)</dd>
 
+  <dt>LEAR</dt>
+  <dd>Legal Entities and Assets Registry</dd>
+
   <dt>NOA</dt>
   <dd>Notice Of Articles (document)</dd>
 
