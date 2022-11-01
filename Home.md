@@ -18,14 +18,23 @@
   <dt>COLIN</dt>
   <dd><a href="https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html">Corporate Online</a></dd>
 
+  <dt>GCP</dt>
+  <dd>Google Cloud Platform</dd>
+
   <dt>IA</dt>
   <dd>Incorporation Application(filing)</dd>
 
   <dt>LEAR</dt>
   <dd>Legal Entities and Assets Registry</dd>
 
+  <dt>MHR</dt>
+  <dd>Mobile Home Registry</dd>
+
   <dt>NOA</dt>
   <dd>Notice Of Articles (document)</dd>
+
+  <dt>PPR</dt>
+  <dd>Personal Property Registry</dd>
 
   <dt>SBC</dt>
   <dd>Service BC</dd>
