@@ -40,5 +40,5 @@
   <dd>Personal Property Registry</dd>
 
   <dt>SBC</dt>
-  <dd>Service BC</dd>
+  <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
 </dl>
