@@ -19,7 +19,7 @@
   <dd><a href="https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html">Corporate Online</a></dd>
 
   <dt>FF</dt>
-  <dd>Feature Flag or Firefox</dd>
+  <dd><a href="https://launchdarkly.com/">Feature Flag</a> or <a href="https://www.mozilla.org/en-CA/firefox/">Firefox</a></dd>
 
   <dt>GCP</dt>
   <dd>Google Cloud Platform</dd>
