@@ -36,6 +36,9 @@
   <dt>NOA</dt>
   <dd>Notice Of Articles (document)</dd>
 
+  <dt>NR</dt>
+  <dd>Name Request</dd>
+
   <dt>PPR</dt>
   <dd>Personal Property Registry</dd>
 
