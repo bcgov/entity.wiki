@@ -18,6 +18,9 @@
   <dt>COLIN</dt>
   <dd><a href="https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html">Corporate Online</a></dd>
 
+  <dt>FF</dt>
+  <dd>Feature Flag or Firefox</dd>
+
   <dt>GCP</dt>
   <dd>Google Cloud Platform</dd>
 
