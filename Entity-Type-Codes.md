@@ -1,1 +1,0 @@
-<h1>Entity Type Codes</h1>
