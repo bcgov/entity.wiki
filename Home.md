@@ -45,3 +45,7 @@
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
 </dl>
+
+<h1>Corporation Type Codes</h1>
+
+See https://github.com/bcgov/bcrs-shared-components/blob/main/src/modules/corp-type-module/corp-type-module.ts.
