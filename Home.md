@@ -24,8 +24,11 @@
   <dt>COLIN</dt>
   <dd><a href="https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html">Corporate Online</a></dd>
 
-  <dt>FF</dt>
-  <dd><a href="https://launchdarkly.com/">Feature Flag</a> or <a href="https://www.mozilla.org/en-CA/firefox/">Firefox</a></dd>
+  <dt>COD</dt>
+  <dd>Change of Directors (filing)</dd>
+
+  <dt>FAS</dt>
+  <dd>Fee Accounting System</dd>
 
   <dt>GCP</dt>
   <dd>Google Cloud Platform</dd>
