@@ -27,6 +27,9 @@
   <dt>COD</dt>
   <dd>Change of Directors (filing)</dd>
 
+  <dt>DW</dt>
+  <dd>Data Warehouse</dd>
+
   <dt>FAS</dt>
   <dd>Fee Accounting System</dd>
 
@@ -47,6 +50,9 @@
 
   <dt>NR</dt>
   <dd>Name Request</dd>
+
+  <dt>OCP</dt>
+  <dd>Openshift Container Platform</dd>
 
   <dt>PPR</dt>
   <dd>Personal Property Registry</dd>
