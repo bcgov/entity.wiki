@@ -7,13 +7,16 @@
   <dd><a href="https://www.bconline.gov.bc.ca/">BC OnLine</a></dd>
 
   <dt>BCROS</dt>
-  <dd>BC Registries and Online Services</dd>
+  <dd><a href="https://www.bcregistry.gov.bc.ca/">BC Registries and Online Services</a></dd>
 
   <dt>CAS</dt>
   <dd>Corporate Accounting Services (govt branch)</dd>
 
   <dt>CFS</dt>
   <dd>Corporate Financial System</dd>
+
+  <dt>CI/CD</dt>
+  <dd>Continuous Integration / Continuous Deployment</dd>
 
   <dt>COA</dt>
   <dd>Change Of Addresses (filing)</dd>
@@ -43,22 +46,25 @@
   <dd>Legal Entities and Assets Registry</dd>
 
   <dt>MHR</dt>
-  <dd>Mobile Home Registry</dd>
+  <dd>Manufactured Home Registry</dd>
 
   <dt>NOA</dt>
   <dd>Notice Of Articles (document)</dd>
 
   <dt>NR</dt>
-  <dd>Name Request</dd>
+  <dd><a href="https://www.bcregistry.ca/namerequest/">Name Request</a></dd>
 
   <dt>OCP</dt>
-  <dd>Openshift Container Platform</dd>
+  <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
 
   <dt>PPR</dt>
-  <dd>Personal Property Registry</dd>
+  <dd><a href="https://www.bcregistry.gov.bc.ca/ppr-marketing/">Personal Property Registry</a></dd>
 
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
+
+  <dt>SME</dt>
+  <dd>Subject Matter Expect</dd>
 </dl>
 
 <h1>Corporation Type Codes</h1>
