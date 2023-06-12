@@ -52,7 +52,7 @@
   <dd>Notice Of Articles (document)</dd>
 
   <dt>NR</dt>
-  <dd><a href="https://www.bcregistry.ca/namerequest/">Name Request</a></dd>
+  <dd><a href="https://www.names.bcregistry.gov.bc.ca/">Name Request</a></dd>
 
   <dt>OCP</dt>
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
