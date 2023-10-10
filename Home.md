@@ -63,6 +63,9 @@
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
 
+  <dt>SOFI</dt>
+  <dd>Societies and Firms OnLine</dd>
+
   <dt>SME</dt>
   <dd>Subject Matter Expect</dd>
 </dl>
