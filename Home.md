@@ -27,9 +27,6 @@
   <dt>COLIN</dt>
   <dd><a href="https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html">Corporate Online</a></dd>
 
-  <dt>COD</dt>
-  <dd>Change of Directors (filing)</dd>
-
   <dt>DW</dt>
   <dd>Data Warehouse</dd>
 
