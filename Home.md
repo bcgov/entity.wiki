@@ -21,6 +21,9 @@
   <dt>COA</dt>
   <dd>Change Of Addresses (filing)</dd>
 
+  <dt>COBRS</dt>
+  <dd></dd>
+
   <dt>COD</dt>
   <dd>Change of Directors (filing)</dd>
 
@@ -54,6 +57,9 @@
   <dt>NR</dt>
   <dd><a href="https://www.names.bcregistry.gov.bc.ca/">Name Request</a></dd>
 
+  <dt>NRO</dt>
+  <dd></dd>
+
   <dt>OCP</dt>
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
 
@@ -65,6 +71,9 @@
 
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
+
+  <dt>Societies Online</dt>
+  <dd><a href="https://www.bcregistry.ca/societies/">Societies Online</a></dd>
 
   <dt>SOFI</dt>
   <dd>Societies and Firms OnLine</dd>
