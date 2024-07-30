@@ -58,7 +58,7 @@
   <dd><a href="https://www.names.bcregistry.gov.bc.ca/">Name Request</a></dd>
 
   <dt>NRO</dt>
-  <dd></dd>
+  <dd><a href="https://www.bcregistrynames.gov.bc.ca">Name Requests Online</a></dd>
 
   <dt>OCP</dt>
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
