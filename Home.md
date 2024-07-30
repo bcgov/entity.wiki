@@ -70,7 +70,7 @@
   <dd>Societies and Firms OnLine</dd>
 
   <dt>SME</dt>
-  <dd>Subject Matter Expect</dd>
+  <dd>Subject Matter Expert</dd>
 </dl>
 
 <h1>Corporation Type Codes</h1>
