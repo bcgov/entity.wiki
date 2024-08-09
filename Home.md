@@ -9,6 +9,9 @@
   <dt>BCROS</dt>
   <dd><a href="https://www.bcregistry.gov.bc.ca/">BC Registries and Online Services</a></dd>
 
+  <dt>BNI</dt>
+  <dd></dd>
+
   <dt>CAS</dt>
   <dd>Corporate Accounting Services (govt branch)</dd>
 
@@ -75,7 +78,7 @@
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
 
-  <dt>Societies Online</dt>
+  <dt>Societies Online (same as SoFi?)</dt>
   <dd><a href="https://www.bcregistry.ca/societies/">Societies Online</a></dd>
 
   <dt>SoFi</dt>
