@@ -51,6 +51,9 @@
   <dt>LEAR</dt>
   <dd>Legal Entities and Assets Registry</dd>
 
+  <dt>LTSA</dt>
+  <dd><a href="https://ltsa.ca/">BC Land Title & Survey Authority</a></dd>
+
   <dt>MHR</dt>
   <dd>Manufactured Home Registry</dd>
 
