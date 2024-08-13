@@ -9,6 +9,9 @@
   <dt>BCROS</dt>
   <dd><a href="https://www.bcregistry.gov.bc.ca/">BC Registries and Online Services</a></dd>
 
+  <dt>BN</dt>
+  <dd>Business Number</dd>
+
   <dt>BNI</dt>
   <dd>?</dd>
 
@@ -51,6 +54,9 @@
   <dt>IA</dt>
   <dd>Incorporation Application(filing)</dd>
 
+  <dt>ICBC</dt>
+  <dd>Insurance Corporation of British Columbia</dd>
+
   <dt>LEAR</dt>
   <dd>Legal Entities and Assets Registry</dd>
 
@@ -92,6 +98,9 @@
 
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
+
+  <dt>SFTP</dt>
+  <dd>Simple File Transfer Protocol</dd>
 
   <dt>Societies Online (same as SoFi?)</dt>
   <dd><a href="https://www.bcregistry.ca/societies/">Societies Online</a></dd>
