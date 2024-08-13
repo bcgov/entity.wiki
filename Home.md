@@ -66,6 +66,9 @@
   <dt>NRO</dt>
   <dd><a href="https://www.bcregistrynames.gov.bc.ca">Name Requests Online</a></dd>
 
+  <dt>NWPTA</dt>
+  <dd>New West Partnership Trade Agreement</dd>
+
   <dt>OCP</dt>
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
 
