@@ -78,8 +78,8 @@
   <dt>NRO</dt>
   <dd><a href="https://www.bcregistrynames.gov.bc.ca">Name Requests Online</a></dd>
 
-  <dt>NUANS</dt>
-  <dd>?</dd>
+  <dt>NUANS Report</dt>
+  <dd><a href="https://canada-nuans.ca/">Corporate name and trademark report</a></dd>
 
   <dt>NWPTA</dt>
   <dd>New West Partnership Trade Agreement</dd>
