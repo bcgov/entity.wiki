@@ -33,6 +33,9 @@
   <dt>COLIN</dt>
   <dd><a href="https://www.corporateonline.gov.bc.ca/corporateonline/colin/static/colin/html/index.html">Corporate Online</a></dd>
 
+  <dt>CRA</dt>
+  <dd>Canada Revenue Agency</dd>
+
   <dt>DITP</dt>
   <dd>Digital Identify & Trust Program</dd>
 
@@ -57,6 +60,9 @@
   <dt>MHR</dt>
   <dd>Manufactured Home Registry</dd>
 
+  <dt>MRAS</dt>
+  <dd>Multi-Jurisdictional Registry Access Service</dd>
+
   <dt>NOA</dt>
   <dd>Notice Of Articles (document)</dd>
 
@@ -65,6 +71,9 @@
 
   <dt>NRO</dt>
   <dd><a href="https://www.bcregistrynames.gov.bc.ca">Name Requests Online</a></dd>
+
+  <dt>NUANS</dt>
+  <dd>?</dd>
 
   <dt>NWPTA</dt>
   <dd>New West Partnership Trade Agreement</dd>
@@ -90,8 +99,14 @@
   <dt>SoFi</dt>
   <dd>Societies and Firms OnLine</dd>
 
+  <dt>SOLR</dt>
+  <dd>?</dd>
+
   <dt>SME</dt>
   <dd>Subject Matter Expert</dd>
+
+  <dt>SSO</dt>
+  <dd>Single Sign On</dd>
 </dl>
 
 ---
