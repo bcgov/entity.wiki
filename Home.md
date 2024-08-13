@@ -102,7 +102,7 @@
   <dt>SFTP</dt>
   <dd>Simple File Transfer Protocol</dd>
 
-  <dt>Societies Online (same as SoFi?)</dt>
+  <dt>Societies Online</dt>
   <dd><a href="https://www.bcregistry.ca/societies/">Societies Online</a></dd>
 
   <dt>SoFi</dt>
