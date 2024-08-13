@@ -91,6 +91,8 @@
   <dd>Subject Matter Expert</dd>
 </dl>
 
+---
+
 <h1>Corporation Type Codes</h1>
 
 See https://github.com/bcgov/bcrs-shared-components/blob/main/src/modules/corp-type-module/corp-type-module.ts.
