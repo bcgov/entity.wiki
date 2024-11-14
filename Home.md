@@ -21,6 +21,9 @@
   <dt>CAS</dt>
   <dd>Corporate Accounting Services (govt branch)</dd>
 
+  <dt>CDT</dt>
+  <dd>Cybersecurity and Digital Trust</dd>
+
   <dt>CFS</dt>
   <dd>Corporate Financial System</dd>
 
