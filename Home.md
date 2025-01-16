@@ -112,7 +112,7 @@
   <dd><a href="https://www.bcregistry.ca/societies/">Societies Online</a></dd>
 
   <dt>SoFi</dt>
-  <dd>Societies and Firms OnLine</dd>
+  <dd>Societies and Firms OnLine (for staff only)</dd>
 
   <dt>SOLR</dt>
   <dd>?</dd>
