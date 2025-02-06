@@ -49,7 +49,7 @@
   <dd>Digital Identify & Trust Program</dd>
 
   <dt>DRS</dt>
-  <dd>Document R? Service</dd>
+  <dd>Document Record Service</dd>
 
   <dt>DW</dt>
   <dd>Data Warehouse</dd>
