@@ -48,6 +48,9 @@
   <dt>DITP</dt>
   <dd>Digital Identify & Trust Program</dd>
 
+  <dt>DRS</dt>
+  <dd>Document R? Service</dd>
+
   <dt>DW</dt>
   <dd>Data Warehouse</dd>
 
