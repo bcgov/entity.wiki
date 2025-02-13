@@ -49,7 +49,7 @@
   <dd>Digital Identify & Trust Program</dd>
 
   <dt>DRS</dt>
-  <dd>Document Record Service</dd>
+  <dd><a href="https://dev.documents.bcregistry.gov.bc.ca/document-management">Document Record Service</a></dd>
 
   <dt>DW</dt>
   <dd>Data Warehouse</dd>
