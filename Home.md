@@ -45,6 +45,9 @@
   <dt>CRA</dt>
   <dd>Canada Revenue Agency</dd>
 
+  <dt>CSO</dt>
+  <dd>Court Services Online</dd>
+
   <dt>DITP</dt>
   <dd>Digital Identify & Trust Program</dd>
 
