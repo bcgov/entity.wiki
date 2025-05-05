@@ -18,6 +18,9 @@
   <dt>BNI</dt>
   <dd>?</dd>
 
+  <dt>BTR</dt>
+  <dd>Business Transparency Registy (see also RTR)</dd>
+
   <dt>CAS</dt>
   <dd>Corporate Accounting Services (govt branch)</dd>
 
@@ -107,6 +110,9 @@
 
   <dt>REGI</dt>
   <dd>?</dd>
+
+  <dt>RTR</dt>
+  <dd>Registrar's Transparency Registy (see also BTR)</dd>
 
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
