@@ -19,7 +19,7 @@
   <dd>?</dd>
 
   <dt>BTR</dt>
-  <dd>Business Transparency Registy (see also RTR)</dd>
+  <dd>Business Transparency Registy (now called RTR)</dd>
 
   <dt>CAS</dt>
   <dd>Corporate Accounting Services (govt branch)</dd>
@@ -112,7 +112,7 @@
   <dd>?</dd>
 
   <dt>RTR</dt>
-  <dd>Registrar's Transparency Registy (see also BTR)</dd>
+  <dd>Registrar's Transparency Registy (was BTR)</dd>
 
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
