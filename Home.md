@@ -140,6 +140,9 @@
 
   <dt>SSO</dt>
   <dd>Single Sign On</dd>
+
+  <dt>STRR</dt>
+  <dd>?</dd>
 </dl>
 
 ---
