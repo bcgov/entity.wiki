@@ -99,11 +99,14 @@
   <dt>NWPTA</dt>
   <dd>New West Partnership Trade Agreement</dd>
 
-  <dt>OKR</dt>
-  <dd>O? Key Results</dd>
+  <dt>OCIO</dt>
+  <dd>?</dd>
 
   <dt>OCP</dt>
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
+
+  <dt>OKR</dt>
+  <dd>O? Key Results</dd>
 
   <dt>OneStop</dt>
   <dd><a hre="https://onestop.gov.bc.ca/">OneStop Business Registry</a> (no longer available)</dd>
