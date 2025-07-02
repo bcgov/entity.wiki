@@ -121,7 +121,7 @@
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
 
   <dt>OKR</dt>
-  <dd>O? Key Results</dd>
+  <dd>Objectives and Key Results</dd>
 
   <dt>OneStop</dt>
   <dd><a hre="https://onestop.gov.bc.ca/">OneStop Business Registry</a> (no longer available)</dd>
@@ -133,7 +133,7 @@
   <dd>BC Registries Digital Services</dd>
 
   <dt>REGI</dt>
-  <dd>?</dd>
+  <dd>BC Registries</dd>
 
   <dt>RTR</dt>
   <dd>Registrar's Transparency Registy (was BTR)</dd>
@@ -153,9 +153,6 @@
   <dt>SoFi</dt>
   <dd>Societies and Firms OnLine (for staff only)</dd>
 
-  <dt>SOLR</dt>
-  <dd>?</dd>
-
   <dt>SME</dt>
   <dd>Subject Matter Expert</dd>
 
@@ -163,7 +160,7 @@
   <dd>Single Sign On</dd>
 
   <dt>STRR</dt>
-  <dd>?</dd>
+  <dd>Short-Term Rental Registry</dd>
 </dl>
 
 ---
