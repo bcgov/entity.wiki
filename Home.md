@@ -99,6 +99,9 @@
   <dt>NWPTA</dt>
   <dd>New West Partnership Trade Agreement</dd>
 
+  <dt>OKR</dt>
+  <dd>O? Key Results</dd>
+
   <dt>OCP</dt>
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
 
