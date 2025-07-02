@@ -112,7 +112,7 @@
   <dd><a href="https://www.bcregistry.gov.bc.ca/ppr-marketing/">Personal Property Registry</a></dd>
 
   <dt>RDS</dt>
-  <dd>?</dd>
+  <dd>BC Registries Digital Services</dd>
 
   <dt>REGI</dt>
   <dd>?</dd>
@@ -122,6 +122,9 @@
 
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
+
+  <dt>SDPI</dt>
+  <dd>?</dd>
 
   <dt>SFTP</dt>
   <dd>Simple File Transfer Protocol</dd>
