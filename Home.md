@@ -33,6 +33,9 @@
   <dt>CI/CD</dt>
   <dd>Continuous Integration / Continuous Deployment</dd>
 
+  <dt>CITZ</dt>
+  <dd>Ministry of Citizens' Services</dd>
+
   <dt>COA</dt>
   <dd>Change Of Addresses (filing)</dd>
 
@@ -60,8 +63,17 @@
   <dt>DW</dt>
   <dd>Data Warehouse</dd>
 
+  <dt>ELT</dt>
+  <dd>Executive Leadership Team</dd>
+
   <dt>FAS</dt>
   <dd>Fee Accounting System</dd>
+
+  <dt>FOI</dt>
+  <dd>Freedom of Information (re: FOIPPA Act)</dd>
+
+  <dt>GCIO</dt>
+  <dd>Government Chief Information Officer</dd>
 
   <dt>GCP</dt>
   <dd>Google Cloud Platform</dd>
@@ -71,6 +83,9 @@
 
   <dt>ICBC</dt>
   <dd>Insurance Corporation of British Columbia</dd>
+
+  <dt>IM/IT</dt>
+  <dd>Information Management / Information Technology</dd>
 
   <dt>LEAR</dt>
   <dd>Legal Entities and Assets Registry</dd>
@@ -100,7 +115,7 @@
   <dd>New West Partnership Trade Agreement</dd>
 
   <dt>OCIO</dt>
-  <dd>?</dd>
+  <dd>Office of the Chief Information Officer</dd>
 
   <dt>OCP</dt>
   <dd><a href="https://console.apps.silver.devops.gov.bc.ca/k8s/cluster/projects">Openshift Container Platform</a></dd>
