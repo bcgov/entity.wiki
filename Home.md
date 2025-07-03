@@ -141,11 +141,11 @@
   <dt>SBC</dt>
   <dd><a href="https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc">Service BC</a></dd>
 
-  <dt>SDPI</dt>
-  <dd>?</dd>
-
   <dt>SFTP</dt>
   <dd>Simple File Transfer Protocol</dd>
+
+  <dt>SME</dt>
+  <dd>Subject Matter Expert</dd>
 
   <dt>Societies Online</dt>
   <dd><a href="https://www.bcregistry.ca/societies/">Societies Online</a></dd>
@@ -153,8 +153,8 @@
   <dt>SoFi</dt>
   <dd>Societies and Firms OnLine (for staff only)</dd>
 
-  <dt>SME</dt>
-  <dd>Subject Matter Expert</dd>
+  <dt>SPDI</dt>
+  <dd>Strategic Partnerships & Data Interoperability</dd>
 
   <dt>SSO</dt>
   <dd>Single Sign On</dd>
