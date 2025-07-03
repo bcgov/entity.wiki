@@ -57,6 +57,9 @@
   <dt>DITP</dt>
   <dd>Digital Identify & Trust Program</dd>
 
+  <dt>DLQ</dt>
+  <dd>Dead Letter Queue</dd>
+
   <dt>DRS</dt>
   <dd><a href="https://dev.documents.bcregistry.gov.bc.ca/document-management">Document Record Service</a></dd>
 
