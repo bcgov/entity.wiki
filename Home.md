@@ -102,6 +102,9 @@
   <dt>MRAS</dt>
   <dd>Multi-Jurisdictional Registry Access Service</dd>
 
+  <dt>NAICS</dt>
+  <dd>North American Industry Classification System</dd>
+
   <dt>NOA</dt>
   <dd>Notice Of Articles (document)</dd>
 
