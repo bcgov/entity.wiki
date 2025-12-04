@@ -66,6 +66,9 @@
   <dt>DW</dt>
   <dd>Data Warehouse</dd>
 
+  <dt>EJV</dt>
+  <dd>Electronic Journal Voucher</dd>
+
   <dt>ELT</dt>
   <dd>Executive Leadership Team</dd>
 
