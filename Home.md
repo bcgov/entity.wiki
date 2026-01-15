@@ -165,6 +165,9 @@
   <dt>SPDI</dt>
   <dd>Strategic Partnerships & Data Interoperability</dd>
 
+  <dt>SRE</dt>
+  <dd>System Reliability Engineering</dd>
+
   <dt>SSO</dt>
   <dd>Single Sign On</dd>
 
